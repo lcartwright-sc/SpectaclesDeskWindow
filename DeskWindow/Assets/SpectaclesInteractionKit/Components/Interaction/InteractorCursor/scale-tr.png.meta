@@ -4,16 +4,12 @@
   ImporterName: FileTextureImporter
   PrimaryAsset: !<reference> a5c1276d-7223-42a0-8399-63776134523d
   PackageType: NotAPackage
-  AssetDataMap:
-    {}
-  ImporterSettings: !<AssetImporterSettings>
-    {}
+  AssetDataMap: {}
+  ImporterSettings: !<AssetImporterSettings> {}
   CompressionSettings: !<SingleCompressionSettings>
     CompressionSettings: !<TextureCompressionSettings>
       Level: Medium
     CompressorName: Size
   PackagePolicy: CannotBeUnpacked
-  DependentFiles:
-    []
-  ExtraData:
-    {}
+  DependentFiles: []
+  ExtraData: {}
